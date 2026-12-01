@@ -2,7 +2,15 @@
 
 Kvízová hra v C# s okenním rozhraním [Avalonia](https://avaloniaui.net/) – běží na macOS, Windows i Linuxu.
 
-## Spuštění
+## Stažení
+
+Hotové verze jsou v [Releases](https://github.com/kupecj25/Chcete-byt-milion-em/releases) – nic dalšího není potřeba instalovat:
+
+- **macOS (Apple Silicon)** – rozbalte zip a spusťte *Chcete být milionářem.app*. Aplikace není podepsaná u Applu, takže ji poprvé otevřete pravým tlačítkem → **Otevřít** (případně Nastavení → Soukromí a zabezpečení → *Přesto otevřít*).
+- **Windows (x64)** – rozbalte zip a spusťte `Milionar.exe`. Když se objeví SmartScreen, klikněte na *Další informace* → *Přesto spustit*.
+- **Linux (x64)** – rozbalte zip, `chmod +x Milionar` a `./Milionar`.
+
+## Spuštění ze zdrojového kódu
 
 Potřebujete [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
