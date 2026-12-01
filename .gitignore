@@ -1,0 +1,61 @@
+# --- .NET / C# build output ---
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+*.dll
+*.exe
+*.pdb
+publish/
+artifacts/
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# --- IDE: Visual Studio, Rider, VS Code ---
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- testy / pokrytí ---
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# --- Python (kdyby se přidala i Python verze) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- systémové soubory ---
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- zálohy a dočasné soubory ---
+*.bak
+*.tmp
+*.swp
+*~
+zaloha/
